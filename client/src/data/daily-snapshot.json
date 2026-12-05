@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:02:52.583Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:41:40.649Z",
   "summary": {
-    "activeIncidents": 4,
-    "monitoredJunctions": 42,
-    "congestionRisk": 16,
-    "aiRecommendations": 5
+    "activeIncidents": 5,
+    "monitoredJunctions": 43,
+    "congestionRisk": 22,
+    "aiRecommendations": 6
   },
   "junctions": [
     {
@@ -13,11 +13,11 @@
       "name": "Kanpur Road",
       "ward": "Ward 07",
       "traffic": "High",
-      "state": "YELLOW",
-      "remaining": 72,
+      "state": "RED",
+      "remaining": 67,
       "x": "40%",
       "y": "46%",
-      "density": 88
+      "density": 92
     },
     {
       "id": "B",
@@ -25,10 +25,10 @@
       "ward": "Ward 03",
       "traffic": "Medium",
       "state": "GREEN",
-      "remaining": 56,
+      "remaining": 60,
       "x": "67%",
       "y": "32%",
-      "density": 48
+      "density": 53
     },
     {
       "id": "C",
@@ -39,7 +39,7 @@
       "remaining": 3,
       "x": "72%",
       "y": "69%",
-      "density": 40
+      "density": 47
     },
     {
       "id": "D",
@@ -47,10 +47,10 @@
       "ward": "Ward 14",
       "traffic": "Low",
       "state": "RED",
-      "remaining": 87,
+      "remaining": 90,
       "x": "29%",
       "y": "72%",
-      "density": 29
+      "density": 36
     }
   ]
 }
