@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T07:41:40.649Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:27:40.758Z",
   "summary": {
-    "activeIncidents": 5,
-    "monitoredJunctions": 43,
-    "congestionRisk": 22,
-    "aiRecommendations": 6
+    "activeIncidents": 3,
+    "monitoredJunctions": 44,
+    "congestionRisk": 28,
+    "aiRecommendations": 7
   },
   "junctions": [
     {
@@ -14,10 +14,10 @@
       "ward": "Ward 07",
       "traffic": "High",
       "state": "RED",
-      "remaining": 67,
+      "remaining": 62,
       "x": "40%",
       "y": "46%",
-      "density": 92
+      "density": 96
     },
     {
       "id": "B",
@@ -25,10 +25,10 @@
       "ward": "Ward 03",
       "traffic": "Medium",
       "state": "GREEN",
-      "remaining": 60,
+      "remaining": 64,
       "x": "67%",
       "y": "32%",
-      "density": 53
+      "density": 58
     },
     {
       "id": "C",
@@ -39,18 +39,18 @@
       "remaining": 3,
       "x": "72%",
       "y": "69%",
-      "density": 47
+      "density": 54
     },
     {
       "id": "D",
       "name": "Sharda Nagar",
       "ward": "Ward 14",
-      "traffic": "Low",
+      "traffic": "Medium",
       "state": "RED",
-      "remaining": 90,
+      "remaining": 93,
       "x": "29%",
       "y": "72%",
-      "density": 36
+      "density": 43
     }
   ]
 }
