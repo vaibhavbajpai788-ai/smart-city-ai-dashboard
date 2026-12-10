@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:15:10.743Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:26:23.949Z",
   "summary": {
-    "activeIncidents": 3,
-    "monitoredJunctions": 43,
-    "congestionRisk": 41,
-    "aiRecommendations": 5
+    "activeIncidents": 4,
+    "monitoredJunctions": 45,
+    "congestionRisk": 36,
+    "aiRecommendations": 7
   },
   "junctions": [
     {
@@ -13,8 +13,8 @@
       "name": "Kanpur Road",
       "ward": "Ward 07",
       "traffic": "High",
-      "state": "YELLOW",
-      "remaining": 49,
+      "state": "RED",
+      "remaining": 47,
       "x": "40%",
       "y": "46%",
       "density": 89
@@ -23,23 +23,23 @@
       "id": "B",
       "name": "Civil Lines",
       "ward": "Ward 03",
-      "traffic": "High",
+      "traffic": "Medium",
       "state": "GREEN",
-      "remaining": 76,
+      "remaining": 81,
       "x": "67%",
       "y": "32%",
-      "density": 75
+      "density": 68
     },
     {
       "id": "C",
       "name": "Mall Road",
       "ward": "Ward 11",
-      "traffic": "High",
+      "traffic": "Medium",
       "state": "YELLOW",
       "remaining": 3,
       "x": "72%",
       "y": "69%",
-      "density": 75
+      "density": 68
     },
     {
       "id": "D",
@@ -47,10 +47,10 @@
       "ward": "Ward 14",
       "traffic": "Medium",
       "state": "RED",
-      "remaining": 102,
+      "remaining": 105,
       "x": "29%",
       "y": "72%",
-      "density": 64
+      "density": 57
     }
   ]
 }
