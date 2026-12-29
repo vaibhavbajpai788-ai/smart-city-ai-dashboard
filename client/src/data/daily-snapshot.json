@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T06:22:56.961Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:01:17.769Z",
   "summary": {
-    "activeIncidents": 4,
-    "monitoredJunctions": 44,
+    "activeIncidents": 5,
+    "monitoredJunctions": 45,
     "congestionRisk": 9,
-    "aiRecommendations": 6
+    "aiRecommendations": 7
   },
   "junctions": [
     {
@@ -14,10 +14,10 @@
       "ward": "Ward 07",
       "traffic": "High",
       "state": "RED",
-      "remaining": 64,
+      "remaining": 67,
       "x": "40%",
       "y": "46%",
-      "density": 83
+      "density": 78
     },
     {
       "id": "B",
@@ -25,7 +25,7 @@
       "ward": "Ward 03",
       "traffic": "Low",
       "state": "GREEN",
-      "remaining": 171,
+      "remaining": 176,
       "x": "67%",
       "y": "32%",
       "density": 8
@@ -47,7 +47,7 @@
       "ward": "Ward 14",
       "traffic": "Low",
       "state": "RED",
-      "remaining": 159,
+      "remaining": 162,
       "x": "29%",
       "y": "72%",
       "density": 8
